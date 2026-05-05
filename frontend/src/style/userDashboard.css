@@ -1,0 +1,96 @@
+/* src/pages/user/UserDashboard.css */
+
+.welcome-banner {
+  background: linear-gradient(135deg, var(--green-dark), var(--green-main));
+  border-radius: var(--radius-lg);
+  padding: 32px 36px;
+  color: white;
+  display: flex;
+  align-items: center;
+  justify-content: space-between;
+  gap: 20px;
+  margin-bottom: 28px;
+  flex-wrap: wrap;
+}
+
+.welcome-banner h1 {
+  color: white;
+  font-size: 1.6rem;
+  margin-bottom: 6px;
+}
+
+.welcome-banner p {
+  color: rgba(255, 255, 255, 0.85);
+  font-size: 1rem;
+}
+
+.stat-grid {
+  display: grid;
+  grid-template-columns: repeat(auto-fill, minmax(180px, 1fr));
+  gap: 16px;
+  margin-bottom: 8px;
+}
+
+.stat-card {
+  background: var(--white);
+  border-radius: var(--radius-lg);
+  padding: 22px 20px;
+  display: flex;
+  align-items: center;
+  gap: 16px;
+  border: 1px solid var(--gray-200);
+  box-shadow: var(--shadow-sm);
+}
+
+.stat-icon {
+  font-size: 2rem;
+}
+
+.stat-value {
+  font-size: 1.8rem;
+  font-weight: 800;
+  color: var(--green-dark);
+}
+
+.stat-label {
+  font-size: 0.83rem;
+  color: var(--gray-600);
+  font-weight: 600;
+}
+
+.lesson-card {
+  display: block;
+  transition: transform 0.2s, box-shadow 0.2s;
+}
+
+.lesson-card:hover {
+  transform: translateY(-3px);
+  box-shadow: var(--shadow-md);
+}
+
+.lesson-card-img {
+  height: 130px;
+  background-size: cover;
+  background-position: center;
+  display: flex;
+  align-items: center;
+  justify-content: center;
+}
+
+.lesson-placeholder-icon {
+  font-size: 2.8rem;
+}
+
+.lesson-card-title {
+  font-size: 1.05rem;
+  margin: 10px 0 6px;
+}
+
+.lesson-card-desc {
+  font-size: 0.87rem;
+  color: var(--gray-600);
+  display: -webkit-box;
+  -webkit-line-clamp: 2;
+  -webkit-box-orient: vertical;
+  overflow: hidden;
+}

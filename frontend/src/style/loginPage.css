@@ -1,0 +1,138 @@
+/* src/pages/LoginPage.css */
+
+.login-page {
+  min-height: 100vh;
+  display: grid;
+  grid-template-columns: 1fr 1fr;
+}
+
+/* ── Left panel ─────────────────────────────────────────────────────────── */
+.login-panel-left {
+  background: linear-gradient(145deg, var(--green-dark) 0%, var(--green-main) 100%);
+  color: white;
+  display: flex;
+  flex-direction: column;
+  justify-content: center;
+  padding: 60px 52px;
+  gap: 40px;
+  position: relative;
+  overflow: hidden;
+}
+
+.login-panel-left::before {
+  content: '';
+  position: absolute;
+  width: 320px;
+  height: 320px;
+  border-radius: 50%;
+  background: rgba(255, 255, 255, 0.05);
+  top: -80px;
+  right: -80px;
+}
+
+.login-panel-left::after {
+  content: '';
+  position: absolute;
+  width: 200px;
+  height: 200px;
+  border-radius: 50%;
+  background: rgba(255, 255, 255, 0.05);
+  bottom: 40px;
+  left: -40px;
+}
+
+.login-logo {
+  font-size: 3.5rem;
+  margin-bottom: 12px;
+}
+
+.login-brand h1 {
+  font-size: 2rem;
+  color: white;
+  margin-bottom: 12px;
+}
+
+.login-brand p {
+  color: rgba(255, 255, 255, 0.8);
+  font-size: 1rem;
+  line-height: 1.6;
+}
+
+.login-features {
+  list-style: none;
+  display: flex;
+  flex-direction: column;
+  gap: 12px;
+}
+
+.login-features li {
+  color: rgba(255, 255, 255, 0.9);
+  font-size: 0.97rem;
+  font-weight: 600;
+  display: flex;
+  align-items: center;
+  gap: 10px;
+}
+
+/* ── Right panel ────────────────────────────────────────────────────────── */
+.login-panel-right {
+  background: var(--gray-100);
+  display: flex;
+  align-items: center;
+  justify-content: center;
+  padding: 40px;
+}
+
+.login-form-box {
+  background: var(--white);
+  border-radius: var(--radius-lg);
+  box-shadow: var(--shadow-lg);
+  padding: 36px;
+  width: 100%;
+  max-width: 420px;
+}
+
+/* ── Tabs ───────────────────────────────────────────────────────────────── */
+.login-tabs {
+  display: flex;
+  border-radius: var(--radius);
+  background: var(--gray-100);
+  padding: 4px;
+  gap: 4px;
+  margin-bottom: 28px;
+}
+
+.login-tab {
+  flex: 1;
+  padding: 9px;
+  border: none;
+  border-radius: 8px;
+  background: none;
+  font-family: var(--font-body);
+  font-weight: 700;
+  font-size: 0.93rem;
+  color: var(--gray-600);
+  cursor: pointer;
+  transition: all 0.18s ease;
+}
+
+.login-tab.active {
+  background: var(--white);
+  color: var(--green-dark);
+  box-shadow: var(--shadow-sm);
+}
+
+/* ── Responsive ─────────────────────────────────────────────────────────── */
+@media (max-width: 768px) {
+  .login-page {
+    grid-template-columns: 1fr;
+  }
+
+  .login-panel-left {
+    display: none;
+  }
+
+  .login-panel-right {
+    padding: 24px 16px;
+  }
+}
